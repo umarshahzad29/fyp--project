@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "202150621004",
+    "project_id": "city-guard-cd511",
+    "storage_bucket": "city-guard-cd511.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:202150621004:android:82c045eb2a7f23b86f69e9",
+        "android_client_info": {
+          "package_name": "com.example.citygurad"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYw6YnaK79bhJEWs7PpMx1_jcTC7rW_xo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
